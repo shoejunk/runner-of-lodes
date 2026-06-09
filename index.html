@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Runner of Lodes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="title">RUNNER&nbsp;OF&nbsp;LODES</div>
+    <div id="hud">
+      <span class="hud-item">SCORE <span id="hud-score">0</span></span>
+      <span class="hud-item">GOLD <span id="hud-gold">0</span></span>
+      <span class="hud-item">MEN <span id="hud-lives">5</span></span>
+    </div>
+    <div id="mode-buttons">
+      <button id="btn-play" class="mode-btn active">PLAY</button>
+      <button id="btn-edit" class="mode-btn">EDIT</button>
+      <button id="btn-restart" class="mode-btn">RESTART</button>
+      <button id="btn-sound" class="mode-btn">SOUND: ON</button>
+    </div>
+  </header>
+
+  <div id="game-wrap">
+    <canvas id="game" width="896" height="512"></canvas>
+    <div id="overlay" class="hidden">
+      <div id="overlay-text">LEVEL COMPLETE!</div>
+      <div id="overlay-sub">Press ENTER to play again</div>
+    </div>
+  </div>
+
+  <div id="editor-panel" class="hidden">
+    <div id="palette"></div>
+    <div id="editor-actions">
+      <button id="btn-ed-save">SAVE</button>
+      <button id="btn-ed-test">TEST PLAY</button>
+      <button id="btn-ed-clear">CLEAR</button>
+      <button id="btn-ed-default">RESET TO DEFAULT</button>
+      <button id="btn-ed-export">EXPORT</button>
+      <button id="btn-ed-import">IMPORT</button>
+    </div>
+    <div id="editor-status"></div>
+  </div>
+
+  <footer id="help">
+    <b>MOVE:</b> Arrow keys / WASD &nbsp;•&nbsp; <b>DIG LEFT:</b> Z &nbsp;•&nbsp; <b>DIG RIGHT:</b> X
+    &nbsp;•&nbsp; Collect all gold, then climb the ladder that appears to the top!
+    Trap guards in dug holes — trapped guards drop their gold. Holes refill: don't get buried!
+  </footer>
+</div>
+
+<script src="js/levels.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+<script src="js/enemies.js"></script>
+<script src="js/render.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
